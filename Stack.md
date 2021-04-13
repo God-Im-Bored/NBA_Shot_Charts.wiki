@@ -7,7 +7,7 @@
 # Frontend
 
 
-# MISC
+# Miscellaneous
 
 [Web APIs](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
 
