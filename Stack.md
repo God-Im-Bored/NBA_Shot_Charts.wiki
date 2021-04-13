@@ -13,5 +13,5 @@
 
 [Player Headshots](https://medium.com/@avinash.sarguru/getting-nba-player-pictures-for-you-application-6106d5530943)
 
-[Bron Headshot](https://ak-static.cms.nba.com/wp-content/uploads/headshots/nba/latest/260x190/2544.png)
+[Bron Headshot Example](https://ak-static.cms.nba.com/wp-content/uploads/headshots/nba/latest/260x190/2544.png)
 
