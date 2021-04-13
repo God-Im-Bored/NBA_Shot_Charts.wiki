@@ -1,4 +1,17 @@
 # Backend
 
 [Flask](https://flask.palletsprojects.com/en/1.1.x/)
+
 [NBA_API](https://github.com/swar/nba_api)
+
+# Frontend
+
+
+# MISC
+
+[Web APIs](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
+
+[Player Headshots](https://medium.com/@avinash.sarguru/getting-nba-player-pictures-for-you-application-6106d5530943)
+
+[Bron Headshot](https://ak-static.cms.nba.com/wp-content/uploads/headshots/nba/latest/260x190/2544.png)
+
