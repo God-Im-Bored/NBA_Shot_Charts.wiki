@@ -2,9 +2,17 @@
 
 [Flask](https://flask.palletsprojects.com/en/1.1.x/)
 
+[CORS Middleware](https://flask-cors.readthedocs.io/en/latest/)
+
 [NBA_API](https://github.com/swar/nba_api)
 
 # Frontend
+
+[React](https://reactjs.org/docs/getting-started.html)
+
+[Material-UI](https://material-ui.com/)
+
+[Axios](https://www.npmjs.com/package/axios)
 
 
 # Miscellaneous
