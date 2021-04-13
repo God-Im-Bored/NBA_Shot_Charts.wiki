@@ -11,5 +11,9 @@ Wireframes:
 Color:
 *user can set application theme to correspond with FAVORITE TEAM's colorway*
 
+[Team Colorways](https://teamcolorcodes.com/nba-team-color-codes/)
+
+[App theme/colorway](https://coolors.co/)
+
 
 
